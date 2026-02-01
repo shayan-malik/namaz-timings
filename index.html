@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form onsubmit="namazTiming(); return false">
+    <div class="container">
+        <div class="namaztimings">
+            <h1>Namaz Timings</h1>
+            <label for="userCity">
+                Enter City Name: <input type="text" id="userCity" required>
+            </label>
+
+
+            <div id="date"></div>
+
+            <div class="allNamaz">
+            <div class="sec1">
+                <ul>
+                <li>Fajr: <span id="fajr"></span></li>
+                <li>dhuhr: <span id="dhuhr"></span></li>
+                <li>Maghrib: <span id="maghrib"></span></li>
+                <li>Sunset: <span id="sunset"></span></li>
+            </ul>
+        </div>
+        
+        <div class="sec2">
+            <ul>
+                <li>Sunrise: <span id="sunrise"></span></li>
+                <li>Asr: <span id="asr"></span></li>
+                <li>Isha: <span id="isha"></span></li>
+                <li>Imsak: <span id="imsak"></span></li>
+                </ul>
+                
+            </div>
+            </div>
+
+        </div>
+    </div>
+    </form>
+    
+
+
+    <script src="script.js"></script>
+</body>
+</html>
